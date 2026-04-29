@@ -4,7 +4,7 @@ from datetime import datetime
 from telegram import Update, ReplyKeyboardMarkup
 from telegram.ext import ApplicationBuilder, CommandHandler, MessageHandler, filters, ContextTypes
 
-TOKEN = os.getenv("8714800328:AAGOvcEaiwad-Xitb9eIL-0ZwDWPVpE82RQ")
+TOKEN = os.getenv("8714800328:AAFuj_8fUL4NmgNERTnRb3TmTe7wsjEfo9Y")
 
 db = sqlite3.connect("hr.db", check_same_thread=False)
 cur = db.cursor()
